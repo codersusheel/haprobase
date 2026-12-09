@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>File System Guide</title>
+  <meta name="description" content="Standard file and folder organization rules for web development projects.">
+
+  <link rel="icon" href="/assets/icons/logo.svg">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px 16px;
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      color: #0f172a;
+    }
+
+    section {
+      background: #fff;
+      padding: 20px;
+      margin: 18px 0;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 16px;
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    code {
+      color: #2563eb;
+    }
+
+    pre code {
+      color: inherit;
+    }
+
+    li {
+      margin: 7px 0;
+    }
+  </style>
+</head>
+
+<body>
+<main>
+
+  <header>
+    <h1>File System Guide</h1>
+    <p>
+      A standard guide for organizing files and folders
+      across web development projects.
+    </p>
+  </header>
+
+  <section>
+    <h2>1. Standard Project Structure</h2>
+
+    <pre><code>project/
+├── index.html
+├── about.html
+├── README.md
+├── llms.txt
+├── pages/
+│   ├── guides/
+│   └── other/
+└── assets/
+    ├── img/
+    │   ├── logo/
+    │   ├── banners/
+    │   ├── profile/
+    │   ├── gallery/
+    │   └── other/
+    ├── icons/
+    │   └── custom/
+    ├── css/
+    │   ├── style.css
+    │   ├── components.css
+    │   └── pages/
+    ├── js/
+    │   ├── main.js
+    │   ├── components.js
+    │   └── pages/
+    ├── data/
+    └── fonts/</code></pre>
+  </section>
+
+  <section>
+    <h2>2. Image Rules</h2>
+    <ul>
+      <li>Logo: assets/img/logo/</li>
+      <li>Banners: assets/img/banners/</li>
+      <li>Profile images: assets/img/profile/</li>
+      <li>Gallery images: assets/img/gallery/</li>
+      <li>Other images: assets/img/other/</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Icon Rules</h2>
+    <ul>
+      <li>Website favicon: assets/icons/</li>
+      <li>Custom SVG icons: assets/icons/custom/</li>
+      <li>Prefer SVG for scalable icons.</li>
+      <li>Use PNG for PWA app icons.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. CSS Rules</h2>
+    <ul>
+      <li>Global styles: assets/css/style.css</li>
+      <li>Reusable components: assets/css/components.css</li>
+      <li>Page-specific styles: assets/css/pages/</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. JavaScript Rules</h2>
+    <ul>
+      <li>Main functionality: assets/js/main.js</li>
+      <li>Reusable components: assets/js/components.js</li>
+      <li>Page-specific scripts: assets/js/pages/</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Data Rules</h2>
+    <p>
+      Store structured website content in JSON files
+      inside assets/data/.
+    </p>
+    <ul>
+      <li>config.json – Website configuration</li>
+      <li>content.json – Website content</li>
+      <li>other.json – Additional structured data</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>7. Naming Rules</h2>
+    <ul>
+      <li>Use lowercase file and folder names.</li>
+      <li>Use hyphens between multiple words.</li>
+      <li>Keep file names meaningful.</li>
+      <li>Use consistent image formats.</li>
+      <li>Avoid duplicate files and unnecessary folders.</li>
+      <li>Do not randomly change established paths.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Important Rule</h2>
+    <p>
+      Every project should follow this standard structure
+      unless a documented project-specific requirement
+      needs a different arrangement.
+    </p>
+    <p>
+      Before creating a new folder or file, check this guide
+      and use the appropriate existing location.
+    </p>
+  </section>
+
+  <footer>
+    <p>File System Guide · Standard Development Guidelines</p>
+  </footer>
+
+</main>
+</body>
+</html>
