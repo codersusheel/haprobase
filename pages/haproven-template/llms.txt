@@ -1,0 +1,55 @@
+# HaproBase
+
+> A Reusable Foundation for Web Development.
+
+## About
+
+HaproBase is an open-source developer resource platform and part of the Haproven Ecosystem. It provides reusable web-development resources, components, code utilities and tools to help developers build websites efficiently.
+
+## Basic Information
+
+- **Name:** HaproBase
+- **Category:** Developer Tools
+- **Type:** Web Development Resource Platform
+- **Version:** 1.0.0
+- **Status:** Active
+- **License:** Open Source
+- **Website:** https://haprobase.netlify.app/
+- **GitHub:** https://github.com/codersusheel/haprobase
+- **Organization:** Haproven
+
+## Purpose
+
+HaproBase aims to:
+- Provide reusable development resources.
+- Reduce repetitive coding.
+- Simplify website development.
+- Organize useful components and utilities.
+- Support developers and open-source projects.
+
+## Technologies
+
+HTML, CSS, JavaScript, JSON and Git.
+
+## Website Guide
+
+- **101 / Page Guide:** https://haprobase.netlify.app/101.html
+- **Resource Directory:** https://haprobase.netlify.app/pages/directory/
+
+## Ecosystem
+
+HaproBase is part of the Haproven Ecosystem and focuses on reusable resources for web development.
+
+## Contributions
+
+Developers can explore the GitHub repository, suggest improvements, report issues and contribute to the project.
+
+## Official Links
+
+- Website: https://haprobase.netlify.app/
+- GitHub: https://github.com/codersusheel/haprobase
+- Haproven: https://haproven.netlify.app/
+
+## Purpose of This File
+
+This document helps people, search engines and AI assistants understand HaproBase, its purpose, resources and relationship with Haproven.
