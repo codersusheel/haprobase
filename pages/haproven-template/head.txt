@@ -1,0 +1,78 @@
+
+<head>
+
+    <!-- ==========================================
+         HAPROVEN | UNIVERSAL PAGES HEAD
+         Version: 1.0.0
+         Brand: Haproven
+         Tagline: Where Ideas Get Proven.
+    =========================================== -->
+
+    <!-- BASIC META -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="color-scheme" content="light dark">
+    <meta name="format-detection" content="telephone=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- PAGE INFORMATION -->
+    <title>Page Title | Haproven</title>
+    <meta name="author" content="Haproven">
+    <meta name="application-name" content="Haproven">
+    <meta name="description" content="Explore Haproven — Hackathons, Projects, Events and Technology. Where Ideas Get Proven.">
+
+    <!-- SEO -->
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="googlebot" content="index, follow">
+    <link rel="canonical" href="https://haproven.netlify.app/pages/">
+
+    <!-- BRAND ICONS -->
+    <link rel="icon" href="../assets/brand/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="../assets/brand/icon.svg">
+    <link rel="apple-touch-icon" href="../assets/brand/logo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- REMIX ICONS -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Haproven">
+    <meta property="og:title" content="Page Title | Haproven">
+    <meta property="og:description" content="Hackathons • Projects • Events • Technology. Where Ideas Get Proven.">
+    <meta property="og:url" content="https://haproven.netlify.app/pages/">
+    <meta property="og:image" content="https://github.com/haproven.png">
+    <meta property="og:image:alt" content="Haproven">
+
+    <!-- TWITTER / X -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Page Title | Haproven">
+    <meta name="twitter:description" content="Where Ideas Get Proven.">
+    <meta name="twitter:image" content="https://github.com/haproven.png">
+
+    <!-- STRUCTURED DATA | JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Haproven",
+        "url": "https://haproven.netlify.app/",
+        "logo": "https://github.com/haproven.png",
+        "description": "Haproven is a technology community focused on hackathons, projects, events and technology.",
+        "email": "haproven.tech@gmail.com",
+        "sameAs": [
+            "https://github.com/haproven"
+        ]
+    }
+    </script>
+
+</head>
