@@ -47,6 +47,8 @@
     <meta name="twitter:description" content="Where Ideas Get Proven.">
     <meta name="twitter:image" content="https://github.com/haproven.png">
 
+    <link rel="stylesheet" href="style.css">
+   
     <script src="/section-data/components/loader.js" defer></script>
 
 
