@@ -1,20 +1,8 @@
 
 <head>
-
-    <!-- ==========================================
-         HAPROVEN | UNIVERSAL PAGES HEAD
-         Version: 1.0.0
-         Brand: Haproven
-         Tagline: Where Ideas Get Proven.
-    =========================================== -->
-
     <!-- BASIC META -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffffff">
-    <meta name="color-scheme" content="light dark">
-    <meta name="format-detection" content="telephone=no">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
     <!-- PAGE INFORMATION -->
     <title>Page Title | Haproven</title>
@@ -58,6 +46,9 @@
     <meta name="twitter:title" content="Page Title | Haproven">
     <meta name="twitter:description" content="Where Ideas Get Proven.">
     <meta name="twitter:image" content="https://github.com/haproven.png">
+
+    <script src="/section-data/components/loader.js" defer></script>
+
 
     <!-- STRUCTURED DATA | JSON-LD -->
     <script type="application/ld+json">
